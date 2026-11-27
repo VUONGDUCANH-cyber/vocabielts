@@ -1,0 +1,111 @@
+body {
+    background-color: #FFFDF7;
+    color: #1F2937;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* MochiMochi style 3D tactile buttons */
+.btn-3d {
+    transition: all 0.12s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-3d:active:not(:disabled) {
+    transform: translateY(3px);
+    border-bottom-width: 1px !important;
+}
+
+/* 3D Flashcard Flip Animation */
+.perspective-1000 {
+    perspective: 1000px;
+}
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transform-style: preserve-3d;
+}
+.flip-card-inner.flipped {
+    transform: rotateY(180deg);
+}
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+}
+.flip-card-back {
+    transform: rotateY(180deg);
+}
+
+/* Floating mascot animation */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+}
+.animate-float {
+    animation: float 3s ease-in-out infinite;
+}
+
+/* Shake animation for wrong answers */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-6px); }
+    40%, 80% { transform: translateX(6px); }
+}
+.animate-shake {
+    animation: shake 0.4s ease-in-out;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #FFF9DB;
+}
+::-webkit-scrollbar-thumb {
+    background: #FCD34D;
+    border-radius: 9999px;
+}
+
+/* Reading Analyzer: highlighted vocabulary hits */
+.vocab-hit {
+    background-color: #FEF3C7;
+    color: #92400E;
+    border-bottom: 2px solid #F59E0B;
+    border-radius: 4px;
+    padding: 0 1px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+.vocab-hit:hover {
+    background-color: #FDE68A;
+}
+.vocab-hit--saved {
+    background-color: #D1FAE5;
+    color: #065F46;
+    border-bottom-color: #10B981;
+}
+.vocab-hit--saved:hover {
+    background-color: #A7F3D0;
+}
+
+/* Reading output keeps pasted line breaks */
+#reading-output {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+/* Floating vocabulary popover */
+#vocab-popover {
+    max-height: 70vh;
+    overflow-y: auto;
+}

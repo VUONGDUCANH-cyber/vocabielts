@@ -1,0 +1,42 @@
+{
+  "name": "MochiIELTS 7.0 — Học Từ Vựng IELTS Thông Minh",
+  "short_name": "MochiIELTS",
+  "description": "Học 2.075 từ vựng IELTS theo 5 cấp độ, lặp lại ngắt quãng SM-2, quét từ vựng trong bài đọc và đồng bộ tiến độ giữa các thiết bị.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "/mochiielts-app",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#FFFDF7",
+  "theme_color": "#FCD34D",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
